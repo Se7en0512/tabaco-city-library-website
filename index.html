@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tabaco City Library and Information Center - Your Community Hub for Learning and Knowledge">
+    <meta name="theme-color" content="#1e5a96">
+    <title>Tabaco City Library & Information Center | TCLIC</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-book"></i>
+                <span>TCLIC</span>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#resources" class="nav-link">Resources</a></li>
+                <li><a href="#programs" class="nav-link">Programs</a></li>
+                <li><a href="#visit" class="nav-link">Visit</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="language-toggle">
+                    <button id="langBtn" class="lang-btn">EN | FIL</button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">Tabaco City Library & Information Center</h1>
+            <p class="hero-subtitle">Your Gateway to Knowledge, Culture, and Community Learning</p>
+            <div class="hero-cta">
+                <button class="btn btn-primary" onclick="scrollTo('services')">Get Library Card</button>
+                <button class="btn btn-secondary" onclick="scrollTo('visit')">Visit Us</button>
+                <a href="#resources" class="btn btn-outline">Browse Catalog</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="quick-stats">
+        <div class="container">
+            <div class="stat-card">
+                <i class="fas fa-book-open"></i>
+                <h3>5000+</h3>
+                <p>Books & Resources</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-users"></i>
+                <h3>8000+</h3>
+                <p>Active Members</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-laptop"></i>
+                <h3>24/7</h3>
+                <p>Digital Access</p>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-award"></i>
+                <h3>25+</h3>
+                <p>Annual Programs</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Our Library</h2>
+                <p>Empowering Our Community Through Knowledge</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <h3>Our Mission</h3>
+                    <p>The Tabaco City Library and Information Center is committed to serving as an educational, cultural, and informational hub for the Tabaco City community. We provide equitable access to quality resources and services that support literacy, lifelong learning, and community development.</p>
+                    
+                    <h3 style="margin-top: 2rem;">Our Vision</h3>
+                    <p>To be a beacon of knowledge and culture, fostering an informed, literate, and empowered community through accessible information and innovative services.</p>
+
+                    <h3 style="margin-top: 2rem;">Our Values</h3>
+                    <ul class="values-list">
+                        <li><strong>Accessibility:</strong> Making knowledge available to all</li>
+                        <li><strong>Community:</strong> Serving our neighbors with dedication</li>
+                        <li><strong>Excellence:</strong> Maintaining high-quality services</li>
+                        <li><strong>Innovation:</strong> Embracing modern solutions</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="placeholder-image">
+                        <i class="fas fa-building"></i>
+                        <p>Library Interior</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Comprehensive Resources for Your Learning Journey</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3>Library Card Registration</h3>
+                    <p>Easy membership registration with valid ID and photos. Gain unlimited access to our resources and services.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-magnifying-glass"></i>
+                    </div>
+                    <h3>Reading & Research</h3>
+                    <p>Dedicated reading and research areas with expert assistance for students, academics, and researchers.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Resource Lending</h3>
+                    <p>Extensive collection of books, periodicals, and multimedia resources available for lending to members.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Digital Programs</h3>
+                    <p>TALINO Online - Access our digital archive and resources 24/7 from anywhere in the world.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Community Programs</h3>
+                    <p>Literacy initiatives, educational workshops, and cultural programs designed for all ages.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <h3>Reference Services</h3>
+                    <p>Expert assistance with research, study support, and information needs from our knowledgeable staff.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources & Catalog Section -->
+    <section id="resources" class="resources">
+        <div class="container">
+            <div class="section-header">
+                <h2>Resources & Catalog</h2>
+                <p>Explore Our Extensive Collection</p>
+            </div>
+            
+            <div class="catalog-search">
+                <input type="text" placeholder="Search books, authors, subjects..." class="search-input">
+                <button class="btn btn-primary"><i class="fas fa-search"></i> Search</button>
+            </div>
+
+            <div class="resources-grid">
+                <div class="resource-item">
+                    <div class="resource-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h4>Print Collection</h4>
+                    <p>5000+ books covering fiction, non-fiction, reference, and local history</p>
+                </div>
+                <div class="resource-item">
+                    <div class="resource-icon">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <h4>Periodicals</h4>
+                    <p>Magazines, journals, and newspapers for current information</p>
+                </div>
+                <div class="resource-item">
+                    <div class="resource-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h4>Multimedia</h4>
+                    <p>DVDs, audiobooks, and digital media resources</p>
+                </div>
+                <div class="resource-item">
+                    <div class="resource-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h4>Digital Archives</h4>
+                    <p>TALINO - Online access to digital collections and databases</p>
+                </div>
+            </div>
+
+            <div class="talino-section">
+                <h3>TALINO Online Access</h3>
+                <p>Access our digital archive and resources from anywhere, anytime</p>
+                <a href="https://tabacolibrary.tabacocity.com.ph" class="btn btn-primary" target="_blank">
+                    <i class="fas fa-external-link-alt"></i> Visit TALINO Portal
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs & Events Section -->
+    <section id="programs" class="programs">
+        <div class="container">
+            <div class="section-header">
+                <h2>Programs & Events</h2>
+                <p>Join Our Community Learning Initiatives</p>
+            </div>
+
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-date">
+                        <span class="month">MAR</span>
+                        <span class="day">25</span>
+                    </div>
+                    <div class="program-content">
+                        <h4>Children's Reading Hour</h4>
+                        <p class="program-time"><i class="fas fa-clock"></i> 2:00 PM - 3:30 PM</p>
+                        <p>Interactive storytelling session for children ages 5-10</p>
+                        <span class="program-tag">Weekly</span>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-date">
+                        <span class="month">MAR</span>
+                        <span class="day">28</span>
+                    </div>
+                    <div class="program-content">
+                        <h4>Digital Literacy Workshop</h4>
+                        <p class="program-time"><i class="fas fa-clock"></i> 10:00 AM - 12:00 PM</p>
+                        <p>Learn basic computer and internet skills for beginners</p>
+                        <span class="program-tag">Monthly</span>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-date">
+                        <span class="month">APR</span>
+                        <span class="day">05</span>
+                    </div>
+                    <div class="program-content">
+                        <h4>Author Meet & Greet</h4>
+                        <p class="program-time"><i class="fas fa-clock"></i> 3:00 PM - 5:00 PM</p>
+                        <p>Meet local authors and discuss their works</p>
+                        <span class="program-tag">Special Event</span>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-date">
+                        <span class="month">APR</span>
+                        <span class="day">12</span>
+                    </div>
+                    <div class="program-content">
+                        <h4>Book Discussion Club</h4>
+                        <p class="program-time"><i class="fas fa-clock"></i> 6:00 PM - 7:30 PM</p>
+                        <p>Monthly gathering to discuss latest literary selections</p>
+                        <span class="program-tag">Monthly</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="programs-cta">
+                <h3>Want to learn more about our programs?</h3>
+                <p>Subscribe to our newsletter to stay updated on all upcoming events and workshops</p>
+                <form class="newsletter-form" onsubmit="handleNewsletterSignup(event)">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visitor Information Section -->
+    <section id="visit" class="visit-info">
+        <div class="container">
+            <div class="section-header">
+                <h2>Visit Us</h2>
+                <p>Everything You Need to Know</p>
+            </div>
+
+            <div class="visit-grid">
+                <div class="visit-card">
+                    <h3><i class="fas fa-map-marker-alt"></i> Location</h3>
+                    <p>3rd Floor, Tabaco City Mall Building</p>
+                    <p>Tabaco City, Albay, Philippines</p>
+                    <a href="https://maps.google.com" target="_blank" class="btn btn-outline">Get Directions</a>
+                </div>
+
+                <div class="visit-card">
+                    <h3><i class="fas fa-clock"></i> Hours</h3>
+                    <ul class="hours-list">
+                        <li><span>Monday - Friday:</span> 9:00 AM - 6:00 PM</li>
+                        <li><span>Saturday:</span> 10:00 AM - 5:00 PM</li>
+                        <li><span>Sunday:</span> Closed</li>
+                        <li><span>Holidays:</span> Closed</span></li>
+                    </ul>
+                </div>
+
+                <div class="visit-card">
+                    <h3><i class="fas fa-phone"></i> Contact</h3>
+                    <p>Phone: +63 (52) 487-2xxx</p>
+                    <p>Email: info@tabacolibrary.com.ph</p>
+                    <p>Facebook: @tabacolibrary.tabacocity</p>
+                </div>
+
+                <div class="visit-card">
+                    <h3><i class="fas fa-wheelchair"></i> Accessibility</h3>
+                    <p>Wheelchair accessible entrance</p>
+                    <p>Accessible restroom facilities</p>
+                    <p>Assistive listening devices available</p>
+                </div>
+
+                <div class="visit-card">
+                    <h3><i class="fas fa-parking"></i> Parking</h3>
+                    <p>Free parking available at Tabaco City Mall</p>
+                    <p>Multiple parking levels</p>
+                    <p>Accessible parking spaces</p>
+                </div>
+
+                <div class="visit-card">
+                    <h3><i class="fas fa-id-card"></i> Membership</h3>
+                    <p>Valid ID required</p>
+                    <p>2x2 photo (1 piece)</p>
+                    <p>Quick registration process</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Library Card Application Section -->
+    <section class="library-card-cta">
+        <div class="container">
+            <h2>Apply for Your Library Card Today</h2>
+            <p>Get unlimited access to our resources and services</p>
+            <form class="card-form" onsubmit="handleLibraryCardForm(event)">
+                <div class="form-group">
+                    <label for="fullname">Full Name *</label>
+                    <input type="text" id="fullname" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Address *</label>
+                    <input type="text" id="address" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-large">Submit Application</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Common Questions About Our Services</p>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Who is eligible for a library card?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Any resident of Tabaco City with a valid ID is eligible. Students, seniors, and PWDs receive special membership privileges. Online-only membership is also available.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>What are the borrowing limits?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Members can borrow up to 5 books at a time for a 14-day period. Reference materials and periodicals cannot be borrowed but can be used in-library.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>What are the late fees?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Late fees are PHP 5.00 per day per book, with a maximum of PHP 100. Members can renew items twice before incurring late fees.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Can I renew borrowed items?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, items can be renewed online or in-person up to 2 times, extending the loan period by 14 days each time, unless reserved by another member.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>How do I access TALINO Online?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Visit tabacolibrary.tabacocity.com.ph and log in with your library card number. If you're a new user, register first with basic information.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Are there spaces for group study?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we have dedicated study areas. Group study rooms can be reserved in advance by calling or visiting the reference desk.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get in Touch</h2>
+                <p>We'd Love to Hear From You</p>
+            </div>
+
+            <div class="contact-grid">
+                <form class="contact-form" onsubmit="handleContactForm(event)">
+                    <div class="form-group">
+                        <label for="contact-name">Your Name *</label>
+                        <input type="text" id="contact-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-email">Email Address *</label>
+                        <input type="email" id="contact-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-subject">Subject *</label>
+                        <input type="text" id="contact-subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message">Message *</label>
+                        <textarea id="contact-message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                </form>
+
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+63 (52) 487-2xxx</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@tabacolibrary.com.ph</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>3rd Floor, Tabaco City Mall Building<br>Tabaco City, Albay, Philippines</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon-Fri: 9 AM - 6 PM<br>Sat: 10 AM - 5 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4><i class="fas fa-book"></i> TCLIC</h4>
+                    <p>Empowering our community through knowledge, literacy, and lifelong learning.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/tabacolibrary.tabacocity" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#visit">Visit</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Library Card</a></li>
+                        <li><a href="#">TALINO Online</a></li>
+                        <li><a href="#">Book Catalog</a></li>
+                        <li><a href="#">E-Resources</a></li>
+                        <li><a href="#">Programs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Policies</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                        <li><a href="#">Library Policies</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tabaco City Library and Information Center. All rights reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> for the Tabaco City Community</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
